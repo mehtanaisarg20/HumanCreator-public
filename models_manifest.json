@@ -1,0 +1,99 @@
+{
+  "checkpoint": {
+    "source": "https://www.modelscope.cn/models/Damo_XR_Lab/LHMPP-700M-PixelShuffle",
+    "revision": "5f1c4274068e11b93721219618d36594b6087cb6",
+    "license": "CC-BY-NC-4.0"
+  },
+  "priors": {
+    "source": "https://huggingface.co/3DAIGC/LHMPP-Prior",
+    "revision": null,
+    "installation": "Manual, upstream prior installer; SMPL-X/FLAME terms apply. Source revision was not retained locally."
+  },
+  "files": [
+    {
+      "destination": "vendor/lhm_plusplus/pretrained_models/Damo_XR_Lab/LHMPP-700M-PixelShuffle/.gitattributes",
+      "bytes": 2130,
+      "sha256": "af3eed633c58be16e6c33f070a9ecbef00296cc50e527b376ae1bde1ec72cd1e"
+    },
+    {
+      "destination": "vendor/lhm_plusplus/pretrained_models/Damo_XR_Lab/LHMPP-700M-PixelShuffle/config.json",
+      "bytes": 3255,
+      "sha256": "08f94cdb0e3910082e9124a3f07d452450f242d1934a9358fd4656904643e18a"
+    },
+    {
+      "destination": "vendor/lhm_plusplus/pretrained_models/Damo_XR_Lab/LHMPP-700M-PixelShuffle/configuration.json",
+      "bytes": 44,
+      "sha256": "b8a80ef57eae01620324d13acaabb12fd3346b7ceb403dd35415df574c69e1bf"
+    },
+    {
+      "destination": "vendor/lhm_plusplus/pretrained_models/Damo_XR_Lab/LHMPP-700M-PixelShuffle/model.safetensors",
+      "bytes": 5226465708,
+      "sha256": "aa0750e7632352c50421c0e041f1e543277ce73a3af7ff26e446399394cac21e"
+    },
+    {
+      "destination": "vendor/lhm_plusplus/pretrained_models/Damo_XR_Lab/LHMPP-700M-PixelShuffle/README.md",
+      "bytes": 1489,
+      "sha256": "5188b0115f385dec24ee2877e0c9e82bfed2c0937c888c9ace4932fffb69a64d"
+    },
+    {
+      "destination": "vendor/lhm_plusplus/pretrained_models/human_model_files/flame/flame_dynamic_embedding.npy",
+      "bytes": 42639,
+      "sha256": "fd046a4740f5e6837e65622d0e050273bb71bbcb1ad6ab322474013a2a23de37"
+    },
+    {
+      "destination": "vendor/lhm_plusplus/pretrained_models/human_model_files/flame/FLAME_NEUTRAL.pkl",
+      "bytes": 53023716,
+      "sha256": "efcd14cc4a69f3a3d9af8ded80146b5b6b50df3bd74cf69108213b144eba725b"
+    },
+    {
+      "destination": "vendor/lhm_plusplus/pretrained_models/human_model_files/flame/flame_static_embedding.pkl",
+      "bytes": 4380,
+      "sha256": "2881bdad8e61e87aad83a3df2e04655c534694089f68ca7144e7350da9e8ad62"
+    },
+    {
+      "destination": "vendor/lhm_plusplus/pretrained_models/human_model_files/flame/2019/generic_model.pkl",
+      "bytes": 53023716,
+      "sha256": "e7f4f6ac7aa97045b3989893386aa94dc5245ded7105bbbf44116bfdf801a050"
+    },
+    {
+      "destination": "vendor/lhm_plusplus/pretrained_models/human_model_files/smplx/MANO_SMPLX_vertex_ids.pkl",
+      "bytes": 13535,
+      "sha256": "e5abe70b6574de25470475091e8008314a5b90127eb48c3e63bfa0adf8c04dcf"
+    },
+    {
+      "destination": "vendor/lhm_plusplus/pretrained_models/human_model_files/smplx/SMPL-X__FLAME_vertex_ids.npy",
+      "bytes": 40312,
+      "sha256": "7e70cdc3659aae699b9732e8dd4af49106310c69b90dc83d9f73e96dbf871e49"
+    },
+    {
+      "destination": "vendor/lhm_plusplus/pretrained_models/human_model_files/smplx/SMPLX_FEMALE.npz",
+      "bytes": 108794146,
+      "sha256": "b2a3686c9d6d218ff6822fba411c607a3c8125a70af340f384ce68bebecabe0e"
+    },
+    {
+      "destination": "vendor/lhm_plusplus/pretrained_models/human_model_files/smplx/SMPLX_MALE.npz",
+      "bytes": 108753445,
+      "sha256": "ab318e3f37d2bfaae26abf4e6fab445c2a610e1d63714794d60379cc263bc2a5"
+    },
+    {
+      "destination": "vendor/lhm_plusplus/pretrained_models/human_model_files/smplx/SMPLX_NEUTRAL.npz",
+      "bytes": 108752058,
+      "sha256": "376021446ddc86e99acacd795182bbef903e61d33b76b9d8b359c2b0865bd992"
+    },
+    {
+      "destination": "vendor/lhm_plusplus/pretrained_models/voxel_grid/cano_1_volume.npz",
+      "bytes": 931137112,
+      "sha256": "c392f6a5c8c9ebde25365f2fb8cb8a66ae90e6330eb761ea7f59450cb6ac7bff"
+    },
+    {
+      "destination": "vendor/lhm_plusplus/pretrained_models/voxel_grid/human_prior_constrain.npz",
+      "bytes": 84064,
+      "sha256": "52a9d4c2a107012a12491f07f1b5d0874c024d35cedef49def992c63927f41ea"
+    },
+    {
+      "destination": "vendor/lhm_plusplus/pretrained_models/dense_sample_points/1_160000.ply",
+      "bytes": 1920120,
+      "sha256": "b07679d85019cc493ed3b42b7711a4430e1d35754e5e93a64d13f2ec08550ec6"
+    }
+  ]
+}

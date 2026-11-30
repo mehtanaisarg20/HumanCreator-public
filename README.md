@@ -1,5 +1,9 @@
 # HumanCreator
 
+Backend source preservation, the captured Linux package lock, verified model
+file manifest and installation status are documented in
+[docs/REPRODUCIBILITY.md](docs/REPRODUCIBILITY.md).
+
 > Development snapshot: the current Windows launchers and some paths are specific
 > to the original machine. A fresh clone is not yet a complete installation.
 > Reconstruction requires separately installed LHM++ source, its checkpoint,

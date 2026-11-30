@@ -1,0 +1,30 @@
+[
+  {
+    "path": "core/models/modeling_humana4o_lrm.py",
+    "status": "modified"
+  },
+  {
+    "path": "core/models/rendering/base_gs_render.py",
+    "status": "modified"
+  },
+  {
+    "path": "core/models/rendering/skinnings/smplx_voxel_skinning.py",
+    "status": "modified"
+  },
+  {
+    "path": "core/models/transformer_block/efficient_pi_transformer_dense.py",
+    "status": "modified"
+  },
+  {
+    "path": "core/structures/gaussian_model.py",
+    "status": "modified"
+  },
+  {
+    "path": "scripts/inference/render_neural_still.py",
+    "status": "local_only"
+  },
+  {
+    "path": "scripts/inference/to_gs_ply.py",
+    "status": "modified"
+  }
+]
