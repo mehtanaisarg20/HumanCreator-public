@@ -1,0 +1,10 @@
+{
+  "name": "human-creator-viewer",
+  "private": true,
+  "version": "0.1.0",
+  "dependencies": {
+    "@mkkellogg/gaussian-splats-3d": "0.4.7",
+    "human-creator-viewer": "file:",
+    "three": "0.185.1"
+  }
+}

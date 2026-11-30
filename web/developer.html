@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>HumanCreator — Developer Diagnostics</title>
+  <link rel="stylesheet" href="/assets/developer.css">
+  <script type="importmap">
+    {"imports":{"three":"/three/build/three.module.js"}}
+  </script>
+</head>
+<body>
+  <header class="appbar">
+    <div><a href="/" class="back">← HumanCreator</a><h1>Photo → 3D diagnostics</h1></div>
+    <div class="connection"><i id="health-dot"></i><span id="health">Connecting…</span></div>
+  </header>
+  <main>
+    <aside class="project-pane panel">
+      <div class="heading"><div><small>PROJECT</small><h2>Inputs</h2></div><button id="refresh" title="Refresh">↻</button></div>
+      <label>Project<select id="project"><option value="">Select a project…</option></select></label>
+      <details><summary>Create project</summary><form id="create-form"><input id="project-name" maxlength="80" placeholder="Project name" required><input id="height" type="number" min="80" max="260" step=".1" placeholder="Height cm (optional)"><button class="primary">Create</button></form></details>
+      <label class="upload">Import source photos<input id="photos" type="file" accept="image/jpeg,image/png,image/webp,image/tiff" multiple></label>
+      <div id="project-facts" class="facts empty">Select a project to inspect its real pipeline state.</div>
+      <section><small>BACKENDS</small><div id="backends" class="stack muted">Not loaded</div></section>
+    </aside>
+
+    <section class="pipeline-pane">
+      <div class="routebar panel"><label>Route<select id="route" disabled></select></label><div id="route-note" class="route-note"></div><div class="actions"><button id="run-selected" disabled>Run selected</button><button id="retry" disabled>Retry</button><button id="next" disabled>Run next</button><button id="full" class="primary" disabled>Run full route</button><button id="cancel" class="danger" disabled>Cancel</button></div></div>
+      <div class="workspace">
+        <nav class="stages panel"><div class="heading"><div><small>REAL STAGES</small><h2>Stage catalog</h2></div></div><div id="stages" class="empty">Choose a project.</div></nav>
+        <article class="detail panel">
+          <div class="heading"><div><small id="stage-kind">STAGE</small><h2 id="stage-title">Nothing selected</h2></div><span id="stage-status" class="badge">idle</span></div>
+          <p id="stage-description" class="muted">Select a backend-supplied stage to see its contract and observed state.</p>
+          <div id="stage-error" class="error hidden"></div>
+          <div class="io-grid"><section><small>PREREQUISITES</small><div id="prerequisites" class="stack empty">—</div></section><section><small>INPUTS</small><div id="inputs" class="stack empty">—</div></section><section><small>EXPECTED OUTPUTS</small><div id="expected" class="stack empty">—</div></section><section><small>OBSERVED OUTPUTS</small><div id="observed" class="stack empty">—</div></section></div>
+          <section class="artifacts"><div class="heading"><div><small>ARTIFACTS</small><h3>Files and viewers</h3></div></div><div id="artifacts" class="artifact-grid empty">No artifacts reported.</div></section>
+          <section id="viewport-section" class="viewport-section hidden"><div class="viewport-head"><strong id="viewport-title">Artifact viewport</strong><span>Drag to orbit · right-drag to pan · wheel to zoom</span><button id="close-viewport">Close</button></div><div id="viewport"></div></section>
+        </article>
+        <aside class="telemetry panel"><div class="heading"><div><small>LIVE</small><h2>Job & logs</h2></div><span id="job-status" class="badge">idle</span></div><div id="job-facts" class="facts empty">No active job.</div><pre id="logs" aria-live="polite">Waiting for a diagnostic job…</pre></aside>
+      </div>
+    </section>
+  </main>
+  <div id="toast" role="status"></div>
+  <script type="module" src="/assets/developer.js"></script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+# Local runtime, model weights, and downloaded backends
+/venv/
+/vendor/
+/.runtime/
+/.cache/
+/node_modules/
+/outputs/
+/models/
+/checkpoints/
+
+# Personal projects, photographs, reconstructions, and diagnostics
+/projects/
+/test_inputs/
+/previews/
+/reports/
+/logs/
+/backups/
+/personal_tester/
+/hf_*.bin
+/.bridge-*.log
+
+# Python/editor/build output
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.pytest-cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+dist/
+build/
+.venv/
+.env
+.env.*
+!.env.example
+
+# Android local/build artifacts
+android-companion/.gradle/
+android-companion/**/build/
+android-companion/local.properties
+*.apk
+*.aab
+
+# OS files
+Thumbs.db
+.DS_Store

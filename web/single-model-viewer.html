@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HumanCreator — Single Model 360° Gate</title>
+  <style>
+    html,body,#viewer{width:100%;height:100%;margin:0;overflow:hidden;background:#070b10;color:#eef4f8;font:14px system-ui,sans-serif}
+    #status{position:fixed;z-index:2;left:16px;top:16px;max-width:560px;padding:12px 16px;border:1px solid #334451;border-radius:9px;background:#0c141ddd;line-height:1.45}
+    #status strong{display:block;color:#78d5ff;margin-bottom:3px}#status.error strong{color:#ff8f8f}
+    #badge{position:fixed;z-index:2;right:16px;top:16px;padding:8px 12px;border-radius:999px;background:#173241dd;color:#9be4ff}
+  </style>
+</head>
+<body>
+  <div id="status"><strong>Loading one immutable 3D model…</strong>Drag to orbit · wheel to zoom · right-drag to pan · O toggles orthographic</div>
+  <div id="badge">ONE MODEL · LIVE CAMERA</div>
+  <div id="viewer"></div>
+  <script type="importmap">
+    {"imports":{"three":"/three/build/three.module.js","three/addons/":"/three/examples/jsm/"}}
+  </script>
+  <script type="module" src="/assets/single-model-viewer.js"></script>
+</body>
+</html>
