@@ -1,15 +1,15 @@
 @echo off
 setlocal
-set "APP_ROOT=G:\softwares\Codex StyleGan\HumanCreator"
+set "APP_ROOT=%~dp0."
 set "VENV=%APP_ROOT%\venv"
 set "PIP_CACHE_DIR=%APP_ROOT%\.cache\pip"
-set "HF_HOME=G:\softwares\Codex StyleGan\HumanCreator\.cache\huggingface"
+set "HF_HOME=%APP_ROOT%\.cache\huggingface"
 rem Use the shared vendor cache so direct runs cannot download a second copy of large checkpoints.
-set "TORCH_HOME=G:\softwares\Codex StyleGan\HumanCreator\vendor\cache\torch"
-set "XDG_CACHE_HOME=G:\softwares\Codex StyleGan\HumanCreator\.cache"
-set "TEMP=G:\softwares\Codex StyleGan\HumanCreator\.cache\temp"
-set "TMP=G:\softwares\Codex StyleGan\HumanCreator\.cache\temp"
-set "HUMANCREATOR_RUNTIME_ROOT=G:\softwares\Codex StyleGan\HumanCreator\.runtime"
+set "TORCH_HOME=%APP_ROOT%\vendor\cache\torch"
+set "XDG_CACHE_HOME=%APP_ROOT%\.cache"
+set "TEMP=%APP_ROOT%\.cache\temp"
+set "TMP=%APP_ROOT%\.cache\temp"
+set "HUMANCREATOR_RUNTIME_ROOT=%APP_ROOT%\.runtime"
 
 if not exist "%VENV%\Scripts\python.exe" (
     powershell -NoProfile -Command "Write-Host '[FAIL] HumanCreator is not installed. Run install.bat first.' -ForegroundColor Red"

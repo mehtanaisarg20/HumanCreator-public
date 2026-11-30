@@ -9,6 +9,19 @@
 > experimental setup scripts are also excluded from this initial snapshot.
 > Do not expect photo-to-model reconstruction to work after cloning alone.
 
+The Windows application dependencies can be installed by running `install.bat`
+from the checkout and started with `run.bat`. Python and Node.js must already be
+installed; the installer first checks the existing G: installations, then PATH.
+The Python requirements pin direct dependencies; transitive dependencies are not
+locked. Backend installation, CUDA inference, and a complete fresh installation
+remain unverified. The LHM++ checkpoint is published at
+https://huggingface.co/3DAIGC/LHMPP-700M-PixelShuffle and its priors at
+https://huggingface.co/3DAIGC/LHMPP-Prior. License and gated-asset terms apply.
+The modified LHM++ code and WSL environment used here are not yet packaged;
+downloading these weights alone will not make reconstruction work.
+`HUMANCREATOR_MODELS`, `HUMANCREATOR_COLMAP`, `HUMANCREATOR_BLENDER`,
+`HUMANCREATOR_MESHROOM`, and `HUMANCREATOR_COMFY_PYTHON` override local paths.
+
 Local, reconstruction-first desktop application for turning multiple
 photographs of one person into a textured, rigged, poseable 3D character.
 

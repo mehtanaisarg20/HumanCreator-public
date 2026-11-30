@@ -1,6 +1,6 @@
 @echo off
 setlocal
-set "APP_ROOT=G:\softwares\Codex StyleGan\HumanCreator"
+set "APP_ROOT=%~dp0."
 set "VENV=%APP_ROOT%\venv"
 set "PIP_CACHE_DIR=%APP_ROOT%\.cache\pip"
 set "HF_HOME=%APP_ROOT%\.cache\huggingface"

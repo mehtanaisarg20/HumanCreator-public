@@ -675,10 +675,10 @@ def diagnostic_artifact(project_id: str, artifact_id: str) -> FileResponse:
 
 
 app.mount("/assets", StaticFiles(directory=WEB_ROOT), name="assets")
-app.mount("/three", StaticFiles(directory=Path(r"G:\softwares\Codex StyleGan\HumanCreator\node_modules\three"), check_dir=False), name="three")
+app.mount("/three", StaticFiles(directory=WEB_ROOT.parent / "node_modules" / "three", check_dir=False), name="three")
 app.mount(
     "/gaussian-splats-3d",
-    StaticFiles(directory=Path(r"G:\softwares\Codex StyleGan\HumanCreator\node_modules\@mkkellogg\gaussian-splats-3d"), check_dir=False),
+    StaticFiles(directory=WEB_ROOT.parent / "node_modules" / "@mkkellogg" / "gaussian-splats-3d", check_dir=False),
     name="gaussian-splats-3d",
 )
 

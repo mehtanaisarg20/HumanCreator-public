@@ -1,12 +1,14 @@
 @echo off
 setlocal EnableExtensions EnableDelayedExpansion
-set "APP_ROOT=G:\softwares\Codex StyleGan\HumanCreator"
+set "APP_ROOT=%~dp0."
 set "PYTHON=G:\Python310\python.exe"
 set "VENV=%APP_ROOT%\venv"
 set "PIP_CACHE_DIR=%APP_ROOT%\.cache\pip"
 set "npm_config_cache=%APP_ROOT%\.cache\npm"
 set "NODE=G:\softwares\nodejs\node.exe"
 set "NPM=G:\softwares\nodejs\npm.cmd"
+if not exist "%PYTHON%" for /f "delims=" %%P in ('where python 2^>nul') do if not exist "%PYTHON%" set "PYTHON=%%P"
+if not exist "%NPM%" for /f "delims=" %%P in ('where npm.cmd 2^>nul') do if not exist "%NPM%" set "NPM=%%P"
 
 echo HumanCreator Setup
 echo ==================
@@ -72,13 +74,7 @@ if exist "%APP_ROOT%\node_modules\three\build\three.module.js" (
     )
 )
 
-echo Checking required reconstruction backends...
-"%VENV%\Scripts\python.exe" "%APP_ROOT%\tools\setup_backends.py"
-if errorlevel 1 (
-    powershell -NoProfile -Command "Write-Host '[FAIL] Required backend setup failed.' -ForegroundColor Red"
-    pause
-    exit /b 1
-)
+echo Application dependencies installed. Reconstruction backends require separate setup; see README.md.
 
 "%VENV%\Scripts\python.exe" -m pip check
 if errorlevel 1 (
