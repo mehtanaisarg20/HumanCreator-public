@@ -32,3 +32,22 @@ Upstream Apache-2.0, NVIDIA and weight-specific notices are retained.
 The captured package list records the working runtime, including direct URLs
 and extension commits. It is an environment snapshot, not a universal solver
 lock. Do not install it over a known-working environment.
+
+## Verification performed
+
+The isolated checkout at `G:/HumanCreator-clean-lhm-check` retrieved upstream
+and applied the overlay successfully. Its inference CLI imported successfully
+using the existing `/opt/lhmpp/venv`. All 17 recorded cached model files passed
+SHA-256 verification. No fresh GPU environment installation or end-to-end
+reconstruction was performed for this change. CI performs source checks only.
+
+`python scripts/download_models.py --cache-root OTHER_CHECKOUT` imports only
+hash-verified assets. This copies files and requires additional space.
+`--download-checkpoint` opts into the approximately 5.3 GB checkpoint download
+from the recorded ModelScope revision; interrupted transfers use curl resume
+and each file is verified before installation. This network path is untested.
+Priors still require manual import; exact relative filenames and expected hashes
+are listed in `models_manifest.json`. The recorded working distribution was
+Ubuntu 24.04 LTS. Python 3.10 must be supplied separately before running
+`bash scripts/setup_wsl.sh`; the system's default Python 3.12 is incompatible.
+The WSL setup script is provided but has not been run on a fresh distribution.
