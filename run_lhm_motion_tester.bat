@@ -1,6 +1,6 @@
 @echo off
 setlocal
-set "APP_ROOT=G:\softwares\Codex StyleGan\HumanCreator"
+set "APP_ROOT=%~dp0."
 set "G_PACKAGES=/mnt/g/softwares/Codex StyleGan/HumanCreator/vendor/lhm_plusplus/python_packages"
 echo Legacy LHM++ Motion/Video Tester
 echo =================================

@@ -1,6 +1,6 @@
 @echo off
 setlocal
-set "APP_ROOT=G:\softwares\Codex StyleGan\HumanCreator"
+set "APP_ROOT=%~dp0."
 set "PYTHON=%APP_ROOT%\venv\Scripts\python.exe"
 echo HumanCreator Photo-to-3D Recovery Troubleshooter
 echo =================================================

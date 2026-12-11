@@ -1,5 +1,17 @@
 # HumanCreator
 
+## Portable application setup
+
+Clone into any writable directory. Install Python 3.10 and Node.js, then run
+`install.bat`. If your default Python is newer, run
+`powershell -ExecutionPolicy Bypass -File scripts/setup.ps1 -Python "PATH_TO_PYTHON310"`.
+Launch with `run.bat`. Windows dependencies are locked in
+`requirements-windows.lock.txt`; GPU reconstruction uses the separate backend
+described below. See [packaging comparison](docs/PACKAGING_COMPARISON.md).
+Optional tool paths and the WSL distribution/interpreter are configurable via
+`HUMANCREATOR_*` environment variables in `human_creator/config.py` and
+`human_creator/diagnostics.py`. No ComfyUI installation is required to launch.
+
 Backend source preservation, the captured Linux package lock, verified model
 file manifest and installation status are documented in
 [docs/REPRODUCIBILITY.md](docs/REPRODUCIBILITY.md).

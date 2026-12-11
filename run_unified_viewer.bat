@@ -1,6 +1,6 @@
 @echo off
 setlocal
-set "APP_ROOT=G:\softwares\Codex StyleGan\HumanCreator"
+set "APP_ROOT=%~dp0."
 set "SCENE=/mnt/g/softwares/Codex StyleGan/HumanCreator/projects/supplied-ai-woman-close-clothing/previews/head_integration/unified_scene_v128_midneck/unified_scene.pt"
 set "REPO=/mnt/g/softwares/Codex StyleGan/HumanCreator/vendor/gagavatar"
 

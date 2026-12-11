@@ -1,10 +1,10 @@
 @echo off
 setlocal
-set "APP_ROOT=G:\softwares\Codex StyleGan\HumanCreator"
+set "APP_ROOT=%~dp0."
 set "VENV=%APP_ROOT%\venv"
 set "PIP_CACHE_DIR=%APP_ROOT%\.cache\pip"
 set "npm_config_cache=%APP_ROOT%\.cache\npm"
-set "NPM=G:\softwares\nodejs\npm.cmd"
+set "NPM=npm.cmd"
 
 if not exist "%VENV%\Scripts\python.exe" (
     powershell -NoProfile -Command "Write-Host '[FAIL] HumanCreator is not installed. Run install.bat first.' -ForegroundColor Red"
