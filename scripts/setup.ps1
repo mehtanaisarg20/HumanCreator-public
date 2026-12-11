@@ -11,17 +11,19 @@ if (-not $VerifyOnly) {
             if (Test-Path 'G:/Python310/python.exe') { $Python = 'G:/Python310/python.exe' }
             else { $Python = (Get-Command python -ErrorAction Stop).Source }
         }
-        & $Python -c 'import sys; assert sys.version_info[:2] == (3,10), "Python 3.10 required; supply -Python path"'
+        & $Python -c 'import sys; assert sys.version_info[:2] == (3,10)'
         if ($LASTEXITCODE) { throw 'Install Python 3.10 or supply -Python.' }
         & $Python -m venv (Join-Path $appRoot 'venv')
         if ($LASTEXITCODE) { throw 'Virtual environment creation failed.' }
     }
+    & $venvPython -m ensurepip
+    if ($LASTEXITCODE) { throw 'pip bootstrap failed.' }
     & $venvPython -m pip install --disable-pip-version-check -r requirements-windows.lock.txt
     if ($LASTEXITCODE) { throw 'Python dependency installation failed.' }
     $npm = (Get-Command npm.cmd -ErrorAction Stop).Source
     & $npm ci --ignore-scripts --no-audit --no-fund
     if ($LASTEXITCODE) { throw 'Viewer installation failed.' }
 }
-& $venvPython -c 'from human_creator.server import app; from human_creator.config import APP_ROOT; print("Application imports:", APP_ROOT, "routes:", len(app.routes))'
+& $venvPython (Join-Path $PSScriptRoot 'smoke_app.py')
 if ($LASTEXITCODE) { throw 'Application import failed.' }
 Write-Host 'Application ready. Run run.bat. GPU reconstruction additionally requires docs/REPRODUCIBILITY.md.'
